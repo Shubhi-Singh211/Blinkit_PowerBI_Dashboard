@@ -1,1 +1,3 @@
 # Blinkit_PowerBI_Dashboard
+
+This repository contains an interactive Power BI dashboard built using Blinkit sales data to analyze business performance and customer purchasing patterns. The dashboard provides insights into key metrics such as total sales, average order value, item category performance, outlet-wise sales, and customer demand trends. Data was cleaned and transformed using Power Query, followed by data modeling and DAX measures to enable accurate analysis. Visualizations were designed to support quick decision-making by highlighting top-performing products, outlet types, and sales trends over time. This project demonstrates practical skills in data analysis, ETL, Power BI reporting, and business insight generation.
